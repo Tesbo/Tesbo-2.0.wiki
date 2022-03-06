@@ -6,8 +6,8 @@ To start working with the Testman,
 
 Now, After Clone, Let's understand the folder structure. 
 
-![TestMan-Framework - Folder Structure](https://user-images.githubusercontent.com/17898412/153551884-38fac2fe-6a7a-478d-a2ce-a8ac572d754f.jpg)
 
+![TestMan-Framework - Folder Structure](https://user-images.githubusercontent.com/17898412/156915647-9ebf9217-9c78-4445-a054-c16d6c812050.jpg)
 
 
 
