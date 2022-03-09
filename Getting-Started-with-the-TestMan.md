@@ -11,7 +11,10 @@ Now, After Clone, Let's understand the folder structure.
 
 
 
+# Steps to create test script in Testman 
 
+
+1. 
 
 
 
