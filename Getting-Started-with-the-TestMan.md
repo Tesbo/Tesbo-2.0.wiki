@@ -13,8 +13,11 @@ Now, After Clone, Let's understand the folder structure.
 
 # Steps to create test script in Testman 
 
-
-1. 
+1. Once the Clone is done, Open `TestConfig.json`
+2. Create/Update the config based on required. The following property should be updated based on your required
+    - env
+    - browser
+    - platform
 
 
 
