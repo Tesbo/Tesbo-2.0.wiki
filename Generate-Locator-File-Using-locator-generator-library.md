@@ -1,0 +1,1 @@
+The locator generator library is useful to generate the XPath 
