@@ -46,6 +46,9 @@ Sample locator files
 For every element, we have to define the JSON object with the `objectGenerate`, `locator_type`, `element_type`, `platform`, `web_locator` or `android_locator` or `iOS_locator`.
 
 
-ObjectGenerate : 
-
+| Config Name    | Data Type | Possible Value                                                                                           | Example                       | Description                                                                                                                          |
+|----------------|-----------|----------------------------------------------------------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|
+| objectGenerate | String    | - generate,  - skip                                                                                      | "objectGenerate": "generate", | It will help you to control, method generator to generate methods or not, Currently Not Implemented, No need to declare now as well  |
+| locator_type   | String    | - xpath - id - css_selector - class_name - name - link_text - partial_link_text - tag - accessibility-id | "locator_type": "xpath",      |                                                                                                                                      |
+| platform       | String    | - Web - Android - iOS       
 
