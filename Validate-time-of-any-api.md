@@ -29,8 +29,8 @@ e.g.
 2. get the API Response time
 
 ``` 
+ JSONObject response = builder.performRequest("login/login_with_valid_credentials");
  ResponseValidator validator = new ResponseValidator(response);
- System.out.println("I mean for it : " + response.get("responseTime"));
  validator.validateResponseTime((Long)response.get("responseTime"));
 
 ```
