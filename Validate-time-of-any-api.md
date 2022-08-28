@@ -36,4 +36,4 @@ e.g.
 ```
 
 
-_Feature available in Testman from v2.0.34 _
+_This Feature available in Test man from v2.0.34_
